@@ -1,0 +1,11 @@
+:root {
+  --background: #101621;
+  --accent: #4de0be;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: #e8edf2;
+  font: 16px/1.5 sans-serif;
+}
