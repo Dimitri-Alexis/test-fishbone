@@ -182,7 +182,6 @@ Notes about anchors: choosing.
 3. Step 3 for anchors, to read before leaving the harbour.
 4. Step 4 for anchors, to read before leaving the harbour.
 5. Step 5 for anchors, to read before leaving the harbour.
-6. Step 6 for anchors, to read before leaving the harbour.
 
 ### Using
 
@@ -193,7 +192,6 @@ Notes about anchors: using.
 3. Step 3 for anchors, to read before leaving the harbour.
 4. Step 4 for anchors, to read before leaving the harbour.
 5. Step 5 for anchors, to read before leaving the harbour.
-6. Step 6 for anchors, to read before leaving the harbour.
 
 ### Storing
 
@@ -204,7 +202,6 @@ Notes about anchors: storing.
 3. Step 3 for anchors, to read before leaving the harbour.
 4. Step 4 for anchors, to read before leaving the harbour.
 5. Step 5 for anchors, to read before leaving the harbour.
-6. Step 6 for anchors, to read before leaving the harbour.
 
 ### Repairing
 
@@ -215,7 +212,6 @@ Notes about anchors: repairing.
 3. Step 3 for anchors, to read before leaving the harbour.
 4. Step 4 for anchors, to read before leaving the harbour.
 5. Step 5 for anchors, to read before leaving the harbour.
-6. Step 6 for anchors, to read before leaving the harbour.
 
 ### Safety
 
@@ -226,7 +222,6 @@ Notes about anchors: safety.
 3. Step 3 for anchors, to read before leaving the harbour.
 4. Step 4 for anchors, to read before leaving the harbour.
 5. Step 5 for anchors, to read before leaving the harbour.
-6. Step 6 for anchors, to read before leaving the harbour.
 
 ## Sails
 
@@ -236,7 +231,7 @@ Notes about sails: choosing.
 
 1. Step 1 for sails, to read before leaving the harbour.
 2. Step 2 for sails, to read before leaving the harbour.
-3. Step 3 for sails, to read before leaving the harbour.
+3. Step 3 for sails, to check twice before leaving the harbour.
 4. Step 4 for sails, to read before leaving the harbour.
 5. Step 5 for sails, to read before leaving the harbour.
 6. Step 6 for sails, to read before leaving the harbour.
@@ -247,7 +242,7 @@ Notes about sails: using.
 
 1. Step 1 for sails, to read before leaving the harbour.
 2. Step 2 for sails, to read before leaving the harbour.
-3. Step 3 for sails, to read before leaving the harbour.
+3. Step 3 for sails, to check twice before leaving the harbour.
 4. Step 4 for sails, to read before leaving the harbour.
 5. Step 5 for sails, to read before leaving the harbour.
 6. Step 6 for sails, to read before leaving the harbour.
@@ -258,7 +253,7 @@ Notes about sails: storing.
 
 1. Step 1 for sails, to read before leaving the harbour.
 2. Step 2 for sails, to read before leaving the harbour.
-3. Step 3 for sails, to read before leaving the harbour.
+3. Step 3 for sails, to check twice before leaving the harbour.
 4. Step 4 for sails, to read before leaving the harbour.
 5. Step 5 for sails, to read before leaving the harbour.
 6. Step 6 for sails, to read before leaving the harbour.
@@ -269,7 +264,7 @@ Notes about sails: repairing.
 
 1. Step 1 for sails, to read before leaving the harbour.
 2. Step 2 for sails, to read before leaving the harbour.
-3. Step 3 for sails, to read before leaving the harbour.
+3. Step 3 for sails, to check twice before leaving the harbour.
 4. Step 4 for sails, to read before leaving the harbour.
 5. Step 5 for sails, to read before leaving the harbour.
 6. Step 6 for sails, to read before leaving the harbour.
@@ -280,7 +275,7 @@ Notes about sails: safety.
 
 1. Step 1 for sails, to read before leaving the harbour.
 2. Step 2 for sails, to read before leaving the harbour.
-3. Step 3 for sails, to read before leaving the harbour.
+3. Step 3 for sails, to check twice before leaving the harbour.
 4. Step 4 for sails, to read before leaving the harbour.
 5. Step 5 for sails, to read before leaving the harbour.
 6. Step 6 for sails, to read before leaving the harbour.
@@ -399,7 +394,7 @@ Notes about buoys: safety.
 5. Step 5 for buoys, to read before leaving the harbour.
 6. Step 6 for buoys, to read before leaving the harbour.
 
-## Radios
+## Radios and signals
 
 ### Choosing
 
